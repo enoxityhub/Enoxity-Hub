@@ -1,0 +1,45 @@
+const menuButton = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.nav');
+menuButton?.addEventListener('click', () => {
+  const open = nav.classList.toggle('open');
+  menuButton.setAttribute('aria-expanded', String(open));
+});
+document.querySelectorAll('.nav a').forEach(link => link.addEventListener('click', () => {
+  nav.classList.remove('open');
+  menuButton?.setAttribute('aria-expanded', 'false');
+}));
+document.getElementById('year').textContent = new Date().getFullYear();
+
+const roles = {
+  aggressive: {
+    index: '01', kicker: 'FAST ENTRY / CLOSE QUARTERS', title: 'OWN THE<br><span>PACE.</span>',
+    description: 'Prioritise mobility and aim-down-sight speed. Take fights on your terms, keep moving between cover and avoid crossing open lanes without a plan.',
+    points: ['Choose mobility-friendly attachments.', 'Keep sprint-to-fire and ADS feel comfortable.', 'Use cover to close distance safely.', 'Practise centring before you challenge.']
+  },
+  balanced: {
+    index: '02', kicker: 'FLEXIBLE PLAY / ALL-ROUND', title: 'STAY<br><span>ADAPTABLE.</span>',
+    description: 'Build for a mix of movement, control and range. A balanced setup gives you room to respond to different situations without being exceptional at only one thing.',
+    points: ['Balance recoil control with handling.', 'Choose an optic only if it genuinely helps.', 'Keep enough mobility for repositioning.', 'Test the build at several engagement distances.']
+  },
+  range: {
+    index: '03', kicker: 'LANE CONTROL / DISTANCE', title: 'OWN THE<br><span>ANGLE.</span>',
+    description: 'Prioritise accuracy and recoil consistency for longer sightlines. Positioning and patience matter: avoid staying exposed after giving away your location.',
+    points: ['Prioritise recoil and accuracy where needed.', 'Use cover and head glitches responsibly.', 'Avoid attachments that make handling unusable.', 'Reposition after opponents identify your lane.']
+  }
+};
+document.querySelectorAll('.tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(item => {
+      item.classList.remove('active');
+      item.setAttribute('aria-selected', 'false');
+    });
+    tab.classList.add('active');
+    tab.setAttribute('aria-selected', 'true');
+    const role = roles[tab.dataset.role];
+    document.getElementById('role-index').textContent = role.index;
+    document.getElementById('role-kicker').textContent = role.kicker;
+    document.getElementById('role-title').innerHTML = role.title;
+    document.getElementById('role-description').textContent = role.description;
+    document.getElementById('role-points').innerHTML = role.points.map(point => `<li>${point}</li>`).join('');
+  });
+});
