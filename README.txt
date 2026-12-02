@@ -1,35 +1,26 @@
-ENOXITY HUB — FREE WEBSITE STARTER
+ENOXITY HUB — WEBSITE UPDATE
 
 CONTENTS
-- index.html: homepage
-- styles.css: responsive dark gaming design
+- index.html: updated homepage
+- styles.css: responsive black-and-gold design
 - script.js: mobile navigation and interactive loadout tabs
+- enoxity-emblem.webp: optimised Enoxity brand emblem
+- favicon.svg: browser tab icon
 - privacy.html: starter privacy notice
 - disclosure.html: affiliate and game disclaimer
 
-PREVIEW
-Open index.html in a browser. The site is static and does not require a database.
+PUBLISH AN UPDATE WITH GITHUB
+1. Open the Enoxity-Hub repository.
+2. Replace index.html, styles.css, script.js, privacy.html and disclosure.html with these updated versions.
+3. Upload favicon.svg to the repository root.
+4. Upload the assets folder and enoxity-emblem.webp inside it. Keep the exact folder path enoxity-emblem.webp.
+5. Commit the changes to the main branch.
+6. GitHub Pages should rebuild automatically. Refresh the live site after a few minutes.
 
-PUBLISH FREE WITH GITHUB PAGES
-1. Create or sign in to a GitHub account at https://github.com/
-2. Create a new PUBLIC repository named enoxity-hub
-3. Upload all five files from this folder to the repository root (not inside another folder).
-4. Open the repository's Settings > Pages.
-5. Under Build and deployment, choose Deploy from a branch.
-6. Select Branch: main and Folder: /(root), then Save.
-7. Wait a few minutes. Your website address should be:
-   https://YOUR-GITHUB-USERNAME.github.io/enoxity-hub/
-8. Open that address on your phone and test every section and link.
-
-IMPORTANT BEFORE LAUNCH
-- Replace the TikTok link in index.html with your actual creator profile URL.
-- Add a real contact email only when you have one you can monitor.
-- Do not add affiliate links until accepted into an affiliate programme. Clearly label paid/affiliate links.
-- The gear section currently says recommendations are coming soon; add only products you have researched and can honestly recommend.
-- The site has no mailing-list backend, payment checkout, analytics or ad network installed.
-- Google AdSense and affiliate networks have approval rules and may require original useful content, a privacy notice, tax/payment details and other checks. Approval and earnings are not guaranteed.
-- Add original guides and screenshots you have rights to use. Avoid copying game assets, other creators' guides, or claiming official status.
-- Check CODM updates before publishing time-sensitive weapon stats or exact meta builds.
-
-NO-COST LIMITS
-GitHub Pages hosting is free for public repositories under its current plan terms. A custom .com domain is not included and is not necessary to launch.
+BEFORE PROMOTION
+- Add the real TikTok/YouTube profile links when ready.
+- Add a monitored contact email before publishing one.
+- Publish original, accurate guides and update time-sensitive game information.
+- Only add affiliate links after joining a programme; label them clearly.
+- This site is independent and is not affiliated with Activision or TiMi Studio Group.
+- No income, traffic or affiliate approval is guaranteed.
